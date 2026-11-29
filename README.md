@@ -17,6 +17,7 @@ build only; each document says what was and was not tested.
 | [docs/hardware.md](docs/hardware.md) | The circuit, block by block, and the Seed pin map |
 | [docs/bom.md](docs/bom.md) | Parts list |
 | [docs/assembly.md](docs/assembly.md) | How to build one from a factory-assembled board |
+| [docs/prompts.md](docs/prompts.md) | Every prompt the owner typed to Claude while the module was designed and built |
 | [hw/](hw/) | The hardware as code: `netlist.py` generates the KiCad schematic, board and checks |
 | [fab/](fab/) | Files for the board maker (Gerbers, parts list, placement), with ordering notes |
 | [firmware/](firmware/README.md) | The sound engine, a desktop test harness, and the programs for the Seed |
