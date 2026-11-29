@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 714 716" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#f4f2ee"/>
+<rect x="24.0" y="24.0" width="303.0" height="642.5" fill="#1d1f24" rx="3"/>
+<rect x="24.0" y="24.0" width="303.0" height="50.0" fill="#ffffff" opacity="0.06"/>
+<rect x="24.0" y="616.5" width="303.0" height="50.0" fill="#ffffff" opacity="0.06"/>
+<rect x="49.0" y="31.0" width="25.0" height="16.0" fill="#f4f2ee" rx="8"/>
+<rect x="49.0" y="643.5" width="25.0" height="16.0" fill="#f4f2ee" rx="8"/>
+<rect x="277.6" y="31.0" width="25.0" height="16.0" fill="#f4f2ee" rx="8"/>
+<rect x="277.6" y="643.5" width="25.0" height="16.0" fill="#f4f2ee" rx="8"/>
+<text x="175.5" y="57.0" font-size="9" text-anchor="middle" fill="#e8e8e8" font-weight="bold" letter-spacing="1">WAVETABLE POLY</text>
+<text x="85.5" y="340.0" font-size="8" text-anchor="middle" fill="#e8e8e8">WAVE</text>
+<text x="175.5" y="340.0" font-size="8" text-anchor="middle" fill="#e8e8e8">CUTOFF</text>
+<text x="265.5" y="340.0" font-size="8" text-anchor="middle" fill="#e8e8e8">RESO</text>
+<text x="85.5" y="422.5" font-size="8" text-anchor="middle" fill="#e8e8e8">ATTACK</text>
+<text x="175.5" y="422.5" font-size="8" text-anchor="middle" fill="#e8e8e8">DECAY</text>
+<text x="265.5" y="422.5" font-size="8" text-anchor="middle" fill="#e8e8e8">SUSTAIN</text>
+<text x="85.5" y="505.0" font-size="8" text-anchor="middle" fill="#e8e8e8">RELEASE</text>
+<text x="175.5" y="505.0" font-size="8" text-anchor="middle" fill="#e8e8e8">ENV AMT</text>
+<text x="265.5" y="505.0" font-size="8" text-anchor="middle" fill="#e8e8e8">REVERB</text>
+<text x="60.5" y="534.0" font-size="8" text-anchor="middle" fill="#e8e8e8">MIDI</text>
+<text x="118.0" y="534.0" font-size="8" text-anchor="middle" fill="#e8e8e8">CV 1</text>
+<text x="175.5" y="534.0" font-size="8" text-anchor="middle" fill="#e8e8e8">CV 2</text>
+<text x="233.0" y="534.0" font-size="8" text-anchor="middle" fill="#e8e8e8">OUT L</text>
+<text x="290.5" y="534.0" font-size="8" text-anchor="middle" fill="#e8e8e8">OUT R</text>
+<text x="269.0" y="182.5" font-size="8" text-anchor="middle" fill="#e8e8e8">SELECT</text>
+<text x="269.0" y="245.0" font-size="8" text-anchor="middle" fill="#e8e8e8">BACK</text>
+<rect x="47.8" y="107.2" width="155.0" height="86.0" fill="#000" stroke="#555"/>
+<polyline fill="none" stroke="#7fe3ff" stroke-width="1.4" points="55.2,145.6 56.4,142.5 57.5,139.7 58.6,137.3 59.7,135.4 60.8,134.2 61.9,133.7 63.0,133.7 64.1,134.2 65.2,135.1 66.3,136.2 67.4,137.3 68.5,138.3 69.6,139.0 70.7,139.5 71.8,139.6 72.9,139.4 74.0,138.9 75.1,138.3 76.2,137.6 77.3,137.1 78.4,136.8 79.5,136.9 80.6,137.3 81.7,138.0 82.8,139.1 83.9,140.3 85.0,141.6 86.1,142.8 87.2,143.7 88.3,144.2 89.4,144.2 90.5,143.7 91.6,142.6 92.7,141.0 93.8,138.9 94.9,136.7 96.0,134.4 97.1,132.2 98.2,130.3 99.3,128.8 100.4,127.9 101.5,127.5 102.7,127.7 103.8,128.3 104.9,129.3 106.0,130.6 107.1,132.0 108.2,133.3 109.3,134.5 110.4,135.4 111.5,136.1 112.6,136.6 113.7,136.9 114.8,137.1 115.9,137.5 117.0,138.0 118.1,138.9 119.2,140.3 120.3,142.1 121.4,144.4 122.5,147.1 123.6,150.1 124.7,153.3 125.8,156.5 126.9,159.5 128.0,162.1 129.1,164.2 130.2,165.7 131.3,166.6 132.4,166.9 133.5,166.6 134.6,165.9 135.7,164.9 136.8,163.8 137.9,162.7 139.0,161.8 140.1,161.2 141.2,160.9 142.3,161.0 143.4,161.4 144.5,161.9 145.6,162.6 146.7,163.2 147.8,163.6 149.0,163.7 150.1,163.5 151.2,162.9 152.3,162.0 153.4,160.8 154.5,159.6 155.6,158.3 156.7,157.2 157.8,156.5 158.9,156.2 160.0,156.5 161.1,157.3 162.2,158.7 163.3,160.5 164.4,162.7 165.5,164.9 166.6,167.2 167.7,169.3 168.8,171.0 169.9,172.2 171.0,172.9 172.1,173.0 173.2,172.6 174.3,171.7 175.4,170.6 176.5,169.2 177.6,167.9 178.7,166.6 179.8,165.5 180.9,164.7 182.0,164.2 183.1,163.8 184.2,163.5 185.3,163.2 186.4,162.8 187.5,162.1 188.6,161.0 189.7,159.4 190.8,157.3 191.9,154.8 193.0,151.9 194.1,148.8 195.2,145.6"/>
+<circle cx="85.5" cy="294.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="85.5" y1="294.0" x2="67.5" y2="271.2" stroke="#fff" stroke-width="2"/>
+<circle cx="175.5" cy="294.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="175.5" y1="294.0" x2="157.5" y2="271.2" stroke="#fff" stroke-width="2"/>
+<circle cx="265.5" cy="294.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="265.5" y1="294.0" x2="247.5" y2="271.2" stroke="#fff" stroke-width="2"/>
+<circle cx="85.5" cy="376.5" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="85.5" y1="376.5" x2="67.5" y2="353.7" stroke="#fff" stroke-width="2"/>
+<circle cx="175.5" cy="376.5" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="175.5" y1="376.5" x2="157.5" y2="353.7" stroke="#fff" stroke-width="2"/>
+<circle cx="265.5" cy="376.5" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="265.5" y1="376.5" x2="247.5" y2="353.7" stroke="#fff" stroke-width="2"/>
+<circle cx="85.5" cy="459.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="85.5" y1="459.0" x2="67.5" y2="436.2" stroke="#fff" stroke-width="2"/>
+<circle cx="175.5" cy="459.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="175.5" y1="459.0" x2="157.5" y2="436.2" stroke="#fff" stroke-width="2"/>
+<circle cx="265.5" cy="459.0" r="30.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="265.5" y1="459.0" x2="247.5" y2="436.2" stroke="#fff" stroke-width="2"/>
+<circle cx="60.5" cy="564.0" r="20.0" fill="#b9bcc2" stroke="#777"/>
+<circle cx="60.5" cy="564.0" r="9.0" fill="#111"/>
+<circle cx="118.0" cy="564.0" r="20.0" fill="#b9bcc2" stroke="#777"/>
+<circle cx="118.0" cy="564.0" r="9.0" fill="#111"/>
+<circle cx="175.5" cy="564.0" r="20.0" fill="#b9bcc2" stroke="#777"/>
+<circle cx="175.5" cy="564.0" r="9.0" fill="#111"/>
+<circle cx="233.0" cy="564.0" r="20.0" fill="#b9bcc2" stroke="#777"/>
+<circle cx="233.0" cy="564.0" r="9.0" fill="#111"/>
+<circle cx="290.5" cy="564.0" r="20.0" fill="#b9bcc2" stroke="#777"/>
+<circle cx="290.5" cy="564.0" r="9.0" fill="#111"/>
+<circle cx="269.0" cy="134.0" r="32.5" fill="#3a3f49" stroke="#9aa0aa"/>
+<line x1="269.0" y1="134.0" x2="249.5" y2="109.3" stroke="#fff" stroke-width="2"/>
+<circle cx="269.0" cy="214.0" r="15.0" fill="#3a3f49" stroke="#9aa0aa"/>
+<rect x="387.0" y="24.0" width="303.0" height="642.5" fill="none" stroke="#bbb" rx="3"/>
+<rect x="393.5" y="75.2" width="290.0" height="540.0" fill="#14553a"/>
+<rect x="399.8" y="79.0" width="177.0" height="167.5" fill="#7fe3ff" fill-opacity="0.15" stroke="#7fe3ff"/>
+<text x="488.2" y="229.0" font-size="8" text-anchor="middle" fill="#bff1ff">OLED module (front)</text>
+<rect x="420.0" y="264.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="510.0" y="264.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="600.0" y="264.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="420.0" y="346.5" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="510.0" y="346.5" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="600.0" y="346.5" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="420.0" y="429.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="510.0" y="429.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="600.0" y="429.0" width="57.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="401.0" y="534.0" width="45.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="458.5" y="534.0" width="45.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="516.0" y="534.0" width="45.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="573.5" y="534.0" width="45.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="631.0" y="534.0" width="45.0" height="67.5" fill="none" stroke="#ffd166"/>
+<rect x="599.0" y="94.0" width="66.0" height="80.0" fill="none" stroke="#ffd166"/>
+<rect x="614.5" y="196.5" width="35.0" height="35.0" fill="none" stroke="#ffd166"/>
+<rect x="445.0" y="82.5" width="86.5" height="13.0" fill="none" stroke="#ffd166"/>
+<circle cx="448.5" cy="294.0" r="3.0" fill="#ffd166"/>
+<circle cx="538.5" cy="294.0" r="3.0" fill="#ffd166"/>
+<circle cx="628.5" cy="294.0" r="3.0" fill="#ffd166"/>
+<circle cx="448.5" cy="376.5" r="3.0" fill="#ffd166"/>
+<circle cx="538.5" cy="376.5" r="3.0" fill="#ffd166"/>
+<circle cx="628.5" cy="376.5" r="3.0" fill="#ffd166"/>
+<circle cx="448.5" cy="459.0" r="3.0" fill="#ffd166"/>
+<circle cx="538.5" cy="459.0" r="3.0" fill="#ffd166"/>
+<circle cx="628.5" cy="459.0" r="3.0" fill="#ffd166"/>
+<circle cx="423.5" cy="564.0" r="3.0" fill="#ffd166"/>
+<circle cx="481.0" cy="564.0" r="3.0" fill="#ffd166"/>
+<circle cx="538.5" cy="564.0" r="3.0" fill="#ffd166"/>
+<circle cx="596.0" cy="564.0" r="3.0" fill="#ffd166"/>
+<circle cx="653.5" cy="564.0" r="3.0" fill="#ffd166"/>
+<circle cx="632.0" cy="134.0" r="3.0" fill="#ffd166"/>
+<circle cx="632.0" cy="214.0" r="3.0" fill="#ffd166"/>
+<rect x="493.5" y="261.5" width="90.0" height="255.0" fill="#ffffff" fill-opacity="0.12" stroke="#fff" stroke-dasharray="5 3"/>
+<rect x="495.9" y="264.0" width="9.0" height="250.0" fill="#fff" fill-opacity="0.55"/>
+<rect x="572.1" y="264.0" width="9.0" height="250.0" fill="#fff" fill-opacity="0.55"/>
+<rect x="396.2" y="142.0" width="107.2" height="50.0" fill="#ffffff" fill-opacity="0.12" stroke="#fff" stroke-dasharray="5 3"/>
+<rect x="508.5" y="136.5" width="60.0" height="125.0" fill="none" stroke="#fff" stroke-dasharray="2 4"/>
+<text x="538.5" y="204.0" font-size="7" text-anchor="middle" fill="#fff">USB plug</text>
+<text x="538.5" y="276.5" font-size="6" text-anchor="middle" fill="#fff">USB end</text>
+<text x="450.0" y="170.5" font-size="7" text-anchor="middle" fill="#fff">power (rear)</text>
+<text x="538.5" y="421.5" font-size="7" text-anchor="middle" fill="#fff">DAISY SEED (rear)</text>
+<text x="175.5" y="694.0" font-size="9" text-anchor="middle" fill="#333">Front panel, 12HP: 60.6 x 128.5 mm</text>
+<text x="538.5" y="694.0" font-size="9" text-anchor="middle" fill="#333">PCB 58 x 108 mm. Yellow: front parts. Dashed: rear.</text>
+</svg>

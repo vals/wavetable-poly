@@ -1,0 +1,20 @@
+Comment,Designator,Footprint,MPN,Quantity
+Daisy Seed,A1,Electrosmith_Daisy_Seed,"Daisy Seed or Seed3, on 2x 1x20 sockets",1
+Eurorack power 2x5,J1,IDC-Header_2x05_P2.54mm_Vertical,2x5 shrouded header 2.54 mm,1
+MIDI IN (TRS A),J2,Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical_CircularHoles,Thonkiconn PJ366ST,1
+OLED 1.3in SPI,J3,OLED_1.3in_SPI_7pin_Socket,"Pololu 3761 (1.3in SH1106 SPI OLED) or identical, on a raised pin header",1
+CV 1 in,J4,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,Thonkiconn PJ398SM,1
+CV 2 in,J5,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,Thonkiconn PJ398SM,1
+OUT L,J6,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,Thonkiconn PJ398SM,1
+OUT R,J7,Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles,Thonkiconn PJ398SM,1
+10k lin WAVE,RV1,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin CUTOFF,RV2,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin RESO,RV3,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin ATTACK,RV4,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin DECAY,RV5,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin SUSTAIN,RV6,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin RELEASE,RV7,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin ENVAMT,RV8,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+10k lin REVERB,RV9,Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP,Alpha RD901F-40-15F-B10K-00D,1
+EC11 encoder,SW1,RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_LongSlots,"Alps EC11E15244G1 or same heights: with switch, 20 mm D-shaft",1
+BACK button,SW2,SW_PUSH_6mm_H13mm,"6x6 mm tactile switch, 13 mm tall",1

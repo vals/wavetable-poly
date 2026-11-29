@@ -1,0 +1,57 @@
+# Control script for the demo (format: harness/control_script.h).
+# Times are seconds from the start of demo.mid.
+
+# Starting patch.
+0.0  set   table BASIC
+0.0  set   filter bp
+0.0  knob  wave    0.0
+0.0  knob  cutoff  0.47
+0.0  knob  reso    0.15
+0.0  knob  attack  0.30
+0.0  knob  decay   0.55
+0.0  knob  sustain 0.70
+0.0  knob  release 0.50
+0.0  knob  envamt  0.62
+0.0  knob  reverb  0.35
+
+# 0-8 s, chords: turn WAVE from sine through triangle and saw to square.
+0.5  ramp  wave 0.0 0.75 3.0
+1.0  frame 01-wave-knob-turning.png
+3.9  frame 02-square.png
+# The mod wheel in the MIDI file then pushes the position further (4-8 s).
+5.9  frame 03-mod-wheel.png
+
+# 8-11.3 s, melody: the SWEEP table, a low-pass filter, the envelope opening it.
+# (Table and filter type are changed in the gaps, while no voice is sounding:
+# changing them under a held note switches at once and can click.)
+7.9  set   table SWEEP
+7.9  set   filter lp
+7.9  knob  wave    0.15
+7.9  knob  cutoff  0.45
+7.9  knob  reso    0.45
+7.9  knob  envamt  0.85
+7.9  knob  attack  0.10
+9.5  frame 04-sweep-table.png
+10.0 ramp  cutoff 0.45 0.60 1.2
+10.6 frame 05-cutoff-knob-turning.png
+
+# 12-16.2 s, pedal and twelve notes: VOWEL table, CV 1 moving the position.
+11.8 set   table VOWEL
+11.8 set   filter bp
+11.8 knob  wave    0.0
+11.8 knob  cutoff  0.70
+11.8 knob  reso    0.10
+11.8 knob  envamt  0.50
+12.0 cvramp 1 0 5 4.0
+15.0 frame 06-eight-voices-cv1.png
+16.9 cv    1 0
+
+# 17.5-20 s, nine keys at once: PULSE table, CV 2 opening the cutoff.
+17.0 set   table PULSE
+17.0 knob  wave    0.3
+17.0 knob  cutoff  0.45
+17.0 knob  attack  0.55
+17.0 knob  release 0.60
+17.0 knob  reverb  0.50
+17.5 cvramp 2 -1 3 2.5
+19.0 frame 07-nine-keys-eight-voices.png

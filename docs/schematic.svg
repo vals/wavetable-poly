@@ -1,0 +1,1150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2064" height="1232" viewBox="0 0 2064 1232" font-family="Helvetica,Arial,sans-serif">
+<rect width="100%" height="100%" fill="#fff"/>
+<text x="14" y="26" font-size="17" font-weight="bold" fill="#111">Wavetable Poly: schematic, rev 0.1 (2026-11-09)</text>
+<text x="14" y="44" font-size="11" fill="#555">12HP Eurorack wavetable polysynth on a Daisy Seed. 80 parts, 52 nets. Source of truth: hw/netlist.py</text>
+<rect x="14.0" y="56.0" width="660.0" height="449.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="26.0" y="76.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">POWER</text>
+<text x="84.0" y="102.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J1</text>
+<text x="104.4" y="102.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">Eurorack power 2x5</text>
+<rect x="84.0" y="110.0" width="96.0" height="156.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="180.0" y1="120.5" x2="194.0" y2="120.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="123.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">-12V</text>
+<text x="187.0" y="118.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="198.0" y="123.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">M12V_IN</text>
+<line x1="180.0" y1="135.5" x2="194.0" y2="135.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="138.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">-12V</text>
+<text x="187.0" y="133.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="198.0" y="138.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">M12V_IN</text>
+<line x1="180.0" y1="150.5" x2="194.0" y2="150.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="153.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="148.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="198.0" y="153.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="165.5" x2="194.0" y2="165.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="168.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="163.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="198.0" y="168.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="180.5" x2="194.0" y2="180.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="183.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="178.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<text x="198.0" y="183.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="195.5" x2="194.0" y2="195.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="198.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="193.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<text x="198.0" y="198.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="210.5" x2="194.0" y2="210.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="213.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="208.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">7</text>
+<text x="198.0" y="213.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="225.5" x2="194.0" y2="225.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="228.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="187.0" y="223.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">8</text>
+<text x="198.0" y="228.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="240.5" x2="194.0" y2="240.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="243.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">+12V</text>
+<text x="187.0" y="238.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">9</text>
+<text x="198.0" y="243.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">P12V_IN</text>
+<line x1="180.0" y1="255.5" x2="194.0" y2="255.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="258.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">+12V</text>
+<text x="187.0" y="253.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">10</text>
+<text x="198.0" y="258.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">P12V_IN</text>
+<line x1="145.0" y1="291.0" x2="165.0" y2="291.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="291.0" x2="213.0" y2="291.0" stroke="#222" stroke-width="1.2"/>
+<rect x="165.0" y="286.0" width="28.0" height="10.0" fill="#c9ccd1" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="179.0" y="281.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">FB1  600R@100MHz</text>
+<text x="141.0" y="294.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">P12V_IN</text>
+<text x="217.0" y="294.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">P12V_F</text>
+<line x1="145.0" y1="321.0" x2="165.0" y2="321.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="321.0" x2="213.0" y2="321.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="321.0" x2="173.0" y2="321.0" stroke="#222" stroke-width="1.2"/>
+<line x1="185.0" y1="321.0" x2="193.0" y2="321.0" stroke="#222" stroke-width="1.2"/>
+<line x1="185.0" y1="315.0" x2="185.0" y2="327.0" stroke="#222" stroke-width="2"/>
+<polygon points="173.0,315.0 173.0,327.0 185.0,321.0" fill="#222"/>
+<text x="179.0" y="311.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">D1  Schottky 1A</text>
+<text x="141.0" y="324.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">P12V_F</text>
+<text x="217.0" y="324.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<line x1="145.0" y1="351.0" x2="165.0" y2="351.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="351.0" x2="213.0" y2="351.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="351.0" x2="176.0" y2="351.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="351.0" x2="193.0" y2="351.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="344.0" x2="176.0" y2="358.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="344.0" x2="182.0" y2="358.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="341.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C1  100n</text>
+<text x="141.0" y="354.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<text x="217.0" y="354.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="381.0" x2="165.0" y2="381.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="381.0" x2="213.0" y2="381.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="381.0" x2="176.0" y2="381.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="381.0" x2="193.0" y2="381.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="374.0" x2="176.0" y2="388.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="374.0" x2="182.0" y2="388.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="371.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C2  10u</text>
+<text x="141.0" y="384.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<text x="217.0" y="384.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="411.0" x2="165.0" y2="411.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="411.0" x2="213.0" y2="411.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="411.0" x2="176.0" y2="411.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="411.0" x2="193.0" y2="411.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="404.0" x2="176.0" y2="418.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="404.0" x2="182.0" y2="418.0" stroke="#222" stroke-width="2"/>
+<text x="168.0" y="408.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="179.0" y="401.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C3  100u</text>
+<text x="141.0" y="414.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<text x="217.0" y="414.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="105.0" x2="495.0" y2="105.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="105.0" x2="543.0" y2="105.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="100.0" width="28.0" height="10.0" fill="#c9ccd1" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="95.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">FB2  600R@100MHz</text>
+<text x="471.0" y="108.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">M12V_IN</text>
+<text x="547.0" y="108.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">M12V_F</text>
+<line x1="475.0" y1="135.0" x2="495.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="135.0" x2="543.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="135.0" x2="503.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<line x1="515.0" y1="135.0" x2="523.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<line x1="515.0" y1="129.0" x2="515.0" y2="141.0" stroke="#222" stroke-width="2"/>
+<polygon points="503.0,129.0 503.0,141.0 515.0,135.0" fill="#222"/>
+<text x="509.0" y="125.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">D2  Schottky 1A</text>
+<text x="471.0" y="138.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<text x="547.0" y="138.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">M12V_F</text>
+<line x1="475.0" y1="165.0" x2="495.0" y2="165.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="165.0" x2="543.0" y2="165.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="165.0" x2="506.0" y2="165.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="165.0" x2="523.0" y2="165.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="158.0" x2="506.0" y2="172.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="158.0" x2="512.0" y2="172.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="155.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C4  100n</text>
+<text x="471.0" y="168.3" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="547.0" y="168.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<line x1="475.0" y1="195.0" x2="495.0" y2="195.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="195.0" x2="543.0" y2="195.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="195.0" x2="506.0" y2="195.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="195.0" x2="523.0" y2="195.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="188.0" x2="506.0" y2="202.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="188.0" x2="512.0" y2="202.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="185.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C5  10u</text>
+<text x="471.0" y="198.3" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="547.0" y="198.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<line x1="475.0" y1="225.0" x2="495.0" y2="225.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="225.0" x2="543.0" y2="225.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="225.0" x2="506.0" y2="225.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="225.0" x2="523.0" y2="225.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="218.0" x2="506.0" y2="232.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="218.0" x2="512.0" y2="232.0" stroke="#222" stroke-width="2"/>
+<text x="498.0" y="222.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="509.0" y="215.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C6  100u</text>
+<text x="471.0" y="228.3" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="547.0" y="228.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<line x1="475.0" y1="255.0" x2="495.0" y2="255.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="255.0" x2="543.0" y2="255.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="250.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="245.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R1  3R3</text>
+<text x="471.0" y="258.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<text x="547.0" y="258.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VIN_F1</text>
+<line x1="475.0" y1="285.0" x2="495.0" y2="285.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="285.0" x2="543.0" y2="285.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="285.0" x2="506.0" y2="285.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="285.0" x2="523.0" y2="285.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="278.0" x2="506.0" y2="292.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="278.0" x2="512.0" y2="292.0" stroke="#222" stroke-width="2"/>
+<text x="498.0" y="282.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="509.0" y="275.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C7  100u</text>
+<text x="471.0" y="288.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VIN_F1</text>
+<text x="547.0" y="288.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="315.0" x2="495.0" y2="315.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="315.0" x2="543.0" y2="315.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="310.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="305.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R2  3R3</text>
+<text x="471.0" y="318.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VIN_F1</text>
+<text x="547.0" y="318.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">SEED_VIN</text>
+<line x1="475.0" y1="345.0" x2="495.0" y2="345.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="345.0" x2="543.0" y2="345.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="345.0" x2="506.0" y2="345.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="345.0" x2="523.0" y2="345.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="338.0" x2="506.0" y2="352.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="338.0" x2="512.0" y2="352.0" stroke="#222" stroke-width="2"/>
+<text x="498.0" y="342.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">+</text>
+<text x="509.0" y="335.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C8  100u</text>
+<text x="471.0" y="348.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">SEED_VIN</text>
+<text x="547.0" y="348.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="375.0" x2="495.0" y2="375.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="375.0" x2="543.0" y2="375.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="370.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="365.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R3  2k</text>
+<text x="471.0" y="378.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<text x="547.0" y="378.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<text x="414.0" y="402.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">U4</text>
+<text x="434.4" y="402.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">LM4040 10V</text>
+<rect x="414.0" y="410.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="510.0" y1="420.5" x2="524.0" y2="420.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="423.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">K</text>
+<text x="517.0" y="418.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="528.0" y="423.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="510.0" y1="435.5" x2="524.0" y2="435.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="438.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A</text>
+<text x="517.0" y="433.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="528.0" y="438.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<line x1="510.0" y1="450.5" x2="524.0" y2="450.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="453.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tie to A</text>
+<text x="517.0" y="448.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="528.0" y="453.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<line x1="475.0" y1="486.0" x2="495.0" y2="486.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="486.0" x2="543.0" y2="486.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="486.0" x2="506.0" y2="486.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="486.0" x2="523.0" y2="486.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="479.0" x2="506.0" y2="493.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="479.0" x2="512.0" y2="493.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="476.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C9  100n</text>
+<text x="471.0" y="489.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<text x="547.0" y="489.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<rect x="688.0" y="56.0" width="330.0" height="449.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="700.0" y="76.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">DAISY SEED</text>
+<text x="778.0" y="102.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">A1</text>
+<text x="798.4" y="102.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">Daisy Seed</text>
+<rect x="778.0" y="110.0" width="150.0" height="306.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="778.0" y1="120.5" x2="764.0" y2="120.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="123.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D0</text>
+<text x="771.0" y="118.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="760.0" y="123.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">BTN_BACK</text>
+<line x1="778.0" y1="135.5" x2="764.0" y2="135.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="138.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D1</text>
+<text x="771.0" y="133.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="760.0" y="138.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_A</text>
+<line x1="778.0" y1="150.5" x2="764.0" y2="150.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="153.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D2</text>
+<text x="771.0" y="148.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="760.0" y="153.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_B</text>
+<line x1="778.0" y1="165.5" x2="764.0" y2="165.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="168.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D3</text>
+<text x="771.0" y="163.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="760.0" y="168.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_SW</text>
+<line x1="778.0" y1="180.5" x2="764.0" y2="180.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="183.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D4</text>
+<text x="771.0" y="178.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<line x1="761.0" y1="177.5" x2="767.0" y2="183.5" stroke="#222" stroke-width="1.2"/>
+<line x1="761.0" y1="183.5" x2="767.0" y2="177.5" stroke="#222" stroke-width="1.2"/>
+<line x1="778.0" y1="195.5" x2="764.0" y2="195.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="198.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D5</text>
+<text x="771.0" y="193.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<line x1="761.0" y1="192.5" x2="767.0" y2="198.5" stroke="#222" stroke-width="1.2"/>
+<line x1="761.0" y1="198.5" x2="767.0" y2="192.5" stroke="#222" stroke-width="1.2"/>
+<line x1="778.0" y1="210.5" x2="764.0" y2="210.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="213.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D6</text>
+<text x="771.0" y="208.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">7</text>
+<line x1="761.0" y1="207.5" x2="767.0" y2="213.5" stroke="#222" stroke-width="1.2"/>
+<line x1="761.0" y1="213.5" x2="767.0" y2="207.5" stroke="#222" stroke-width="1.2"/>
+<line x1="778.0" y1="225.5" x2="764.0" y2="225.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="228.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D7 CS</text>
+<text x="771.0" y="223.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">8</text>
+<text x="760.0" y="228.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_CS</text>
+<line x1="778.0" y1="240.5" x2="764.0" y2="240.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="243.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D8 SCK</text>
+<text x="771.0" y="238.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">9</text>
+<text x="760.0" y="243.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_SCK</text>
+<line x1="778.0" y1="255.5" x2="764.0" y2="255.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="258.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D9</text>
+<text x="771.0" y="253.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">10</text>
+<text x="760.0" y="258.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_DC</text>
+<line x1="778.0" y1="270.5" x2="764.0" y2="270.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="273.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D10 MOSI</text>
+<text x="771.0" y="268.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">11</text>
+<text x="760.0" y="273.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_MOSI</text>
+<line x1="778.0" y1="285.5" x2="764.0" y2="285.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="288.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D11</text>
+<text x="771.0" y="283.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">12</text>
+<text x="760.0" y="288.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_RST</text>
+<line x1="778.0" y1="300.5" x2="764.0" y2="300.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="303.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D12</text>
+<text x="771.0" y="298.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">13</text>
+<line x1="761.0" y1="297.5" x2="767.0" y2="303.5" stroke="#222" stroke-width="1.2"/>
+<line x1="761.0" y1="303.5" x2="767.0" y2="297.5" stroke="#222" stroke-width="1.2"/>
+<line x1="778.0" y1="315.5" x2="764.0" y2="315.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="318.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D13 TX</text>
+<text x="771.0" y="313.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">14</text>
+<text x="760.0" y="318.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_TX</text>
+<line x1="778.0" y1="330.5" x2="764.0" y2="330.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="333.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">D14 RX</text>
+<text x="771.0" y="328.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">15</text>
+<text x="760.0" y="333.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_RX</text>
+<line x1="778.0" y1="345.5" x2="764.0" y2="345.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="348.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">AUDIO IN L</text>
+<text x="771.0" y="343.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">16</text>
+<text x="760.0" y="348.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="778.0" y1="360.5" x2="764.0" y2="360.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="363.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">AUDIO IN R</text>
+<text x="771.0" y="358.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">17</text>
+<text x="760.0" y="363.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="778.0" y1="375.5" x2="764.0" y2="375.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="378.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">AUDIO OUT L</text>
+<text x="771.0" y="373.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">18</text>
+<text x="760.0" y="378.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_OUT_L</text>
+<line x1="778.0" y1="390.5" x2="764.0" y2="390.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="393.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">AUDIO OUT R</text>
+<text x="771.0" y="388.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">19</text>
+<text x="760.0" y="393.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_OUT_R</text>
+<line x1="778.0" y1="405.5" x2="764.0" y2="405.5" stroke="#222" stroke-width="1.2"/>
+<text x="782.0" y="408.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">AGND</text>
+<text x="771.0" y="403.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">20</text>
+<text x="760.0" y="408.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="928.0" y1="120.5" x2="942.0" y2="120.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="123.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">DGND</text>
+<text x="935.0" y="118.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">40</text>
+<text x="946.0" y="123.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="928.0" y1="135.5" x2="942.0" y2="135.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="138.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">VIN</text>
+<text x="935.0" y="133.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">39</text>
+<text x="946.0" y="138.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">SEED_VIN</text>
+<line x1="928.0" y1="150.5" x2="942.0" y2="150.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="153.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">3V3D</text>
+<text x="935.0" y="148.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">38</text>
+<text x="946.0" y="153.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<line x1="928.0" y1="165.5" x2="942.0" y2="165.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="168.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D30</text>
+<text x="935.0" y="163.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">37</text>
+<line x1="939.0" y1="162.5" x2="945.0" y2="168.5" stroke="#222" stroke-width="1.2"/>
+<line x1="939.0" y1="168.5" x2="945.0" y2="162.5" stroke="#222" stroke-width="1.2"/>
+<line x1="928.0" y1="180.5" x2="942.0" y2="180.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="183.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D29</text>
+<text x="935.0" y="178.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">36</text>
+<line x1="939.0" y1="177.5" x2="945.0" y2="183.5" stroke="#222" stroke-width="1.2"/>
+<line x1="939.0" y1="183.5" x2="945.0" y2="177.5" stroke="#222" stroke-width="1.2"/>
+<line x1="928.0" y1="195.5" x2="942.0" y2="195.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="198.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A11</text>
+<text x="935.0" y="193.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">35</text>
+<line x1="939.0" y1="192.5" x2="945.0" y2="198.5" stroke="#222" stroke-width="1.2"/>
+<line x1="939.0" y1="198.5" x2="945.0" y2="192.5" stroke="#222" stroke-width="1.2"/>
+<line x1="928.0" y1="210.5" x2="942.0" y2="210.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="213.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D27</text>
+<text x="935.0" y="208.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">34</text>
+<line x1="939.0" y1="207.5" x2="945.0" y2="213.5" stroke="#222" stroke-width="1.2"/>
+<line x1="939.0" y1="213.5" x2="945.0" y2="207.5" stroke="#222" stroke-width="1.2"/>
+<line x1="928.0" y1="225.5" x2="942.0" y2="225.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="228.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D26</text>
+<text x="935.0" y="223.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">33</text>
+<line x1="939.0" y1="222.5" x2="945.0" y2="228.5" stroke="#222" stroke-width="1.2"/>
+<line x1="939.0" y1="228.5" x2="945.0" y2="222.5" stroke="#222" stroke-width="1.2"/>
+<line x1="928.0" y1="240.5" x2="942.0" y2="240.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="243.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A10</text>
+<text x="935.0" y="238.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">32</text>
+<text x="946.0" y="243.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_ADC</text>
+<line x1="928.0" y1="255.5" x2="942.0" y2="255.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="258.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A9</text>
+<text x="935.0" y="253.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">31</text>
+<text x="946.0" y="258.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_ADC</text>
+<line x1="928.0" y1="270.5" x2="942.0" y2="270.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="273.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A8</text>
+<text x="935.0" y="268.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">30</text>
+<text x="946.0" y="273.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_REVERB</text>
+<line x1="928.0" y1="285.5" x2="942.0" y2="285.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="288.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A7</text>
+<text x="935.0" y="283.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">29</text>
+<text x="946.0" y="288.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ENVAMT</text>
+<line x1="928.0" y1="300.5" x2="942.0" y2="300.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="303.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A6</text>
+<text x="935.0" y="298.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">28</text>
+<text x="946.0" y="303.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RELEASE</text>
+<line x1="928.0" y1="315.5" x2="942.0" y2="315.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="318.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A5</text>
+<text x="935.0" y="313.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">27</text>
+<text x="946.0" y="318.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_SUSTAIN</text>
+<line x1="928.0" y1="330.5" x2="942.0" y2="330.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="333.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A4</text>
+<text x="935.0" y="328.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">26</text>
+<text x="946.0" y="333.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_DECAY</text>
+<line x1="928.0" y1="345.5" x2="942.0" y2="345.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="348.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A3</text>
+<text x="935.0" y="343.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">25</text>
+<text x="946.0" y="348.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ATTACK</text>
+<line x1="928.0" y1="360.5" x2="942.0" y2="360.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="363.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A2</text>
+<text x="935.0" y="358.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">24</text>
+<text x="946.0" y="363.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RESO</text>
+<line x1="928.0" y1="375.5" x2="942.0" y2="375.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="378.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A1</text>
+<text x="935.0" y="373.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">23</text>
+<text x="946.0" y="378.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_CUTOFF</text>
+<line x1="928.0" y1="390.5" x2="942.0" y2="390.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="393.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A0</text>
+<text x="935.0" y="388.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">22</text>
+<text x="946.0" y="393.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_WAVE</text>
+<line x1="928.0" y1="405.5" x2="942.0" y2="405.5" stroke="#222" stroke-width="1.2"/>
+<text x="924.0" y="408.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">3V3A</text>
+<text x="935.0" y="403.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">21</text>
+<text x="946.0" y="408.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<text x="758.0" y="438.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">TP1</text>
+<text x="785.6" y="438.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">MIDI TX pad</text>
+<rect x="758.0" y="446.0" width="96.0" height="21.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="854.0" y1="456.5" x2="868.0" y2="456.5" stroke="#222" stroke-width="1.2"/>
+<text x="850.0" y="459.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">1</text>
+<text x="861.0" y="454.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="872.0" y="459.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_TX</text>
+<rect x="1032.0" y="56.0" width="330.0" height="449.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="1044.0" y="76.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">MIDI IN</text>
+<text x="1102.0" y="102.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J2</text>
+<text x="1122.4" y="102.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">MIDI IN (TRS A)</text>
+<rect x="1102.0" y="110.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1198.0" y1="120.5" x2="1212.0" y2="120.5" stroke="#222" stroke-width="1.2"/>
+<text x="1194.0" y="123.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tip</text>
+<text x="1205.0" y="118.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">T</text>
+<text x="1216.0" y="123.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_K</text>
+<line x1="1198.0" y1="135.5" x2="1212.0" y2="135.5" stroke="#222" stroke-width="1.2"/>
+<text x="1194.0" y="138.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ring</text>
+<text x="1205.0" y="133.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">R</text>
+<text x="1216.0" y="138.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_SRC</text>
+<line x1="1198.0" y1="150.5" x2="1212.0" y2="150.5" stroke="#222" stroke-width="1.2"/>
+<text x="1194.0" y="153.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">sleeve</text>
+<text x="1205.0" y="148.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S</text>
+<text x="1216.0" y="153.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_SHLD</text>
+<line x1="1163.0" y1="186.0" x2="1183.0" y2="186.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1211.0" y1="186.0" x2="1231.0" y2="186.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1183.0" y1="186.0" x2="1194.0" y2="186.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1200.0" y1="186.0" x2="1211.0" y2="186.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1194.0" y1="179.0" x2="1194.0" y2="193.0" stroke="#222" stroke-width="2"/>
+<line x1="1200.0" y1="179.0" x2="1200.0" y2="193.0" stroke="#222" stroke-width="2"/>
+<text x="1197.0" y="176.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C15  100n</text>
+<text x="1159.0" y="189.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_SHLD</text>
+<text x="1235.0" y="189.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1163.0" y1="216.0" x2="1183.0" y2="216.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1211.0" y1="216.0" x2="1231.0" y2="216.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1183.0" y="211.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1197.0" y="206.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R4  220R</text>
+<text x="1159.0" y="219.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_SRC</text>
+<text x="1235.0" y="219.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_A</text>
+<line x1="1163.0" y1="246.0" x2="1183.0" y2="246.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1211.0" y1="246.0" x2="1231.0" y2="246.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1183.0" y1="246.0" x2="1191.0" y2="246.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1203.0" y1="246.0" x2="1211.0" y2="246.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1203.0" y1="240.0" x2="1203.0" y2="252.0" stroke="#222" stroke-width="2"/>
+<polygon points="1191.0,240.0 1191.0,252.0 1203.0,246.0" fill="#222"/>
+<text x="1197.0" y="236.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">D3  Schottky 1A</text>
+<text x="1159.0" y="249.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_K</text>
+<text x="1235.0" y="249.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_A</text>
+<text x="1122.0" y="273.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">U3</text>
+<text x="1142.4" y="273.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">H11L1S</text>
+<rect x="1122.0" y="281.0" width="150.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1122.0" y1="291.5" x2="1108.0" y2="291.5" stroke="#222" stroke-width="1.2"/>
+<text x="1126.0" y="294.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">A</text>
+<text x="1115.0" y="289.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="1104.0" y="294.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_A</text>
+<line x1="1122.0" y1="306.5" x2="1108.0" y2="306.5" stroke="#222" stroke-width="1.2"/>
+<text x="1126.0" y="309.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">K</text>
+<text x="1115.0" y="304.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="1104.0" y="309.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_K</text>
+<line x1="1122.0" y1="321.5" x2="1108.0" y2="321.5" stroke="#222" stroke-width="1.2"/>
+<text x="1126.0" y="324.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">NC</text>
+<text x="1115.0" y="319.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<line x1="1105.0" y1="318.5" x2="1111.0" y2="324.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1105.0" y1="324.5" x2="1111.0" y2="318.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1272.0" y1="291.5" x2="1286.0" y2="291.5" stroke="#222" stroke-width="1.2"/>
+<text x="1268.0" y="294.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">VCC</text>
+<text x="1279.0" y="289.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<text x="1290.0" y="294.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<line x1="1272.0" y1="306.5" x2="1286.0" y2="306.5" stroke="#222" stroke-width="1.2"/>
+<text x="1268.0" y="309.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="1279.0" y="304.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<text x="1290.0" y="309.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1272.0" y1="321.5" x2="1286.0" y2="321.5" stroke="#222" stroke-width="1.2"/>
+<text x="1268.0" y="324.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">VO</text>
+<text x="1279.0" y="319.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="1290.0" y="324.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_RX</text>
+<line x1="1163.0" y1="357.0" x2="1183.0" y2="357.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1211.0" y1="357.0" x2="1231.0" y2="357.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1183.0" y1="357.0" x2="1194.0" y2="357.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1200.0" y1="357.0" x2="1211.0" y2="357.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1194.0" y1="350.0" x2="1194.0" y2="364.0" stroke="#222" stroke-width="2"/>
+<line x1="1200.0" y1="350.0" x2="1200.0" y2="364.0" stroke="#222" stroke-width="2"/>
+<text x="1197.0" y="347.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C12  100n</text>
+<text x="1159.0" y="360.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<text x="1235.0" y="360.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1163.0" y1="387.0" x2="1183.0" y2="387.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1211.0" y1="387.0" x2="1231.0" y2="387.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1183.0" y="382.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1197.0" y="377.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R5  270R</text>
+<text x="1159.0" y="390.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<text x="1235.0" y="390.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">MIDI_RX</text>
+<rect x="1376.0" y="56.0" width="330.0" height="449.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="1388.0" y="76.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">DISPLAY</text>
+<line x1="1507.0" y1="105.0" x2="1527.0" y2="105.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1555.0" y1="105.0" x2="1575.0" y2="105.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1527.0" y="100.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1541.0" y="95.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R6  47R</text>
+<text x="1503.0" y="108.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_SCK</text>
+<text x="1579.0" y="108.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_SCK</text>
+<line x1="1507.0" y1="135.0" x2="1527.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1555.0" y1="135.0" x2="1575.0" y2="135.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1527.0" y="130.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1541.0" y="125.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R7  47R</text>
+<text x="1503.0" y="138.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_MOSI</text>
+<text x="1579.0" y="138.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_MOSI</text>
+<text x="1446.0" y="162.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J3</text>
+<text x="1466.4" y="162.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">OLED 1.3in SPI</text>
+<rect x="1446.0" y="170.0" width="96.0" height="111.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1542.0" y1="180.5" x2="1556.0" y2="180.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="183.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">GND</text>
+<text x="1549.0" y="178.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="1560.0" y="183.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1542.0" y1="195.5" x2="1556.0" y2="195.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="198.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">VCC</text>
+<text x="1549.0" y="193.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="1560.0" y="198.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<line x1="1542.0" y1="210.5" x2="1556.0" y2="210.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="213.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D0 SCK</text>
+<text x="1549.0" y="208.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="1560.0" y="213.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_SCK</text>
+<line x1="1542.0" y1="225.5" x2="1556.0" y2="225.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="228.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">D1 MOSI</text>
+<text x="1549.0" y="223.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="1560.0" y="228.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_MOSI</text>
+<line x1="1542.0" y1="240.5" x2="1556.0" y2="240.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="243.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">RES</text>
+<text x="1549.0" y="238.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<text x="1560.0" y="243.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_RST</text>
+<line x1="1542.0" y1="255.5" x2="1556.0" y2="255.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="258.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">DC</text>
+<text x="1549.0" y="253.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<text x="1560.0" y="258.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_DC</text>
+<line x1="1542.0" y1="270.5" x2="1556.0" y2="270.5" stroke="#222" stroke-width="1.2"/>
+<text x="1538.0" y="273.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">CS</text>
+<text x="1549.0" y="268.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">7</text>
+<text x="1560.0" y="273.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OLED_CS</text>
+<line x1="1507.0" y1="306.0" x2="1527.0" y2="306.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1555.0" y1="306.0" x2="1575.0" y2="306.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="306.0" x2="1538.0" y2="306.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1544.0" y1="306.0" x2="1555.0" y2="306.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1538.0" y1="299.0" x2="1538.0" y2="313.0" stroke="#222" stroke-width="2"/>
+<line x1="1544.0" y1="299.0" x2="1544.0" y2="313.0" stroke="#222" stroke-width="2"/>
+<text x="1541.0" y="296.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C13  100n</text>
+<text x="1503.0" y="309.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<text x="1579.0" y="309.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1507.0" y1="336.0" x2="1527.0" y2="336.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1555.0" y1="336.0" x2="1575.0" y2="336.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="336.0" x2="1538.0" y2="336.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1544.0" y1="336.0" x2="1555.0" y2="336.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1538.0" y1="329.0" x2="1538.0" y2="343.0" stroke="#222" stroke-width="2"/>
+<line x1="1544.0" y1="329.0" x2="1544.0" y2="343.0" stroke="#222" stroke-width="2"/>
+<text x="1541.0" y="326.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C14  10u</text>
+<text x="1503.0" y="339.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3D</text>
+<text x="1579.0" y="339.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<rect x="1720.0" y="56.0" width="330.0" height="449.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="1732.0" y="76.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">ENCODER AND BUTTON</text>
+<text x="1790.0" y="102.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">SW1</text>
+<text x="1817.6" y="102.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">EC11 encoder</text>
+<rect x="1790.0" y="110.0" width="96.0" height="96.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1886.0" y1="120.5" x2="1900.0" y2="120.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="123.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">A</text>
+<text x="1893.0" y="118.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">A</text>
+<text x="1904.0" y="123.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_A</text>
+<line x1="1886.0" y1="135.5" x2="1900.0" y2="135.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="138.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">B</text>
+<text x="1893.0" y="133.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">B</text>
+<text x="1904.0" y="138.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_B</text>
+<line x1="1886.0" y1="150.5" x2="1900.0" y2="150.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="153.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">common</text>
+<text x="1893.0" y="148.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">C</text>
+<text x="1904.0" y="153.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1886.0" y1="165.5" x2="1900.0" y2="165.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="168.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">switch</text>
+<text x="1893.0" y="163.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S1</text>
+<text x="1904.0" y="168.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_SW</text>
+<line x1="1886.0" y1="180.5" x2="1900.0" y2="180.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="183.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">switch</text>
+<text x="1893.0" y="178.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S2</text>
+<text x="1904.0" y="183.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1886.0" y1="195.5" x2="1900.0" y2="195.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="198.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="1893.0" y="193.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="1904.0" y="198.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1851.0" y1="231.0" x2="1871.0" y2="231.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1899.0" y1="231.0" x2="1919.0" y2="231.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1871.0" y1="231.0" x2="1882.0" y2="231.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1888.0" y1="231.0" x2="1899.0" y2="231.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1882.0" y1="224.0" x2="1882.0" y2="238.0" stroke="#222" stroke-width="2"/>
+<line x1="1888.0" y1="224.0" x2="1888.0" y2="238.0" stroke="#222" stroke-width="2"/>
+<text x="1885.0" y="221.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C16  10n</text>
+<text x="1847.0" y="234.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_A</text>
+<text x="1923.0" y="234.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1851.0" y1="261.0" x2="1871.0" y2="261.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1899.0" y1="261.0" x2="1919.0" y2="261.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1871.0" y1="261.0" x2="1882.0" y2="261.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1888.0" y1="261.0" x2="1899.0" y2="261.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1882.0" y1="254.0" x2="1882.0" y2="268.0" stroke="#222" stroke-width="2"/>
+<line x1="1888.0" y1="254.0" x2="1888.0" y2="268.0" stroke="#222" stroke-width="2"/>
+<text x="1885.0" y="251.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C17  10n</text>
+<text x="1847.0" y="264.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">ENC_B</text>
+<text x="1923.0" y="264.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="1790.0" y="288.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">SW2</text>
+<text x="1817.6" y="288.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">BACK button</text>
+<rect x="1790.0" y="296.0" width="96.0" height="36.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1886.0" y1="306.5" x2="1900.0" y2="306.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="309.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">1</text>
+<text x="1893.0" y="304.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="1904.0" y="309.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">BTN_BACK</text>
+<line x1="1886.0" y1="321.5" x2="1900.0" y2="321.5" stroke="#222" stroke-width="1.2"/>
+<text x="1882.0" y="324.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">2</text>
+<text x="1893.0" y="319.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="1904.0" y="324.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<rect x="14.0" y="519.0" width="990.0" height="239.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="26.0" y="539.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">CV INPUTS</text>
+<text x="84.0" y="565.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J4</text>
+<text x="104.4" y="565.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">CV 1 in</text>
+<rect x="84.0" y="573.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="180.0" y1="583.5" x2="194.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="586.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tip</text>
+<text x="187.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">T</text>
+<text x="198.0" y="586.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_IN</text>
+<line x1="180.0" y1="598.5" x2="194.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="601.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">normal</text>
+<text x="187.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">TN</text>
+<text x="198.0" y="601.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="613.5" x2="194.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="616.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">sleeve</text>
+<text x="187.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S</text>
+<text x="198.0" y="616.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="649.0" x2="165.0" y2="649.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="649.0" x2="213.0" y2="649.0" stroke="#222" stroke-width="1.2"/>
+<rect x="165.0" y="644.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="179.0" y="639.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R8  100k</text>
+<text x="141.0" y="652.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_IN</text>
+<text x="217.0" y="652.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_SUM</text>
+<line x1="145.0" y1="679.0" x2="165.0" y2="679.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="679.0" x2="213.0" y2="679.0" stroke="#222" stroke-width="1.2"/>
+<rect x="165.0" y="674.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="179.0" y="669.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R9  200k</text>
+<text x="141.0" y="682.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<text x="217.0" y="682.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_SUM</text>
+<line x1="145.0" y1="709.0" x2="165.0" y2="709.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="709.0" x2="213.0" y2="709.0" stroke="#222" stroke-width="1.2"/>
+<rect x="165.0" y="704.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="179.0" y="699.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R10  33k</text>
+<text x="141.0" y="712.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_SUM</text>
+<text x="217.0" y="712.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_ADC</text>
+<line x1="145.0" y1="739.0" x2="165.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="739.0" x2="213.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="739.0" x2="176.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="739.0" x2="193.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="732.0" x2="176.0" y2="746.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="732.0" x2="182.0" y2="746.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="729.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C27  1n</text>
+<text x="141.0" y="742.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_SUM</text>
+<text x="217.0" y="742.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_ADC</text>
+<text x="414.0" y="565.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J5</text>
+<text x="434.4" y="565.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">CV 2 in</text>
+<rect x="414.0" y="573.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="510.0" y1="583.5" x2="524.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="586.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tip</text>
+<text x="517.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">T</text>
+<text x="528.0" y="586.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_IN</text>
+<line x1="510.0" y1="598.5" x2="524.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="601.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">normal</text>
+<text x="517.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">TN</text>
+<text x="528.0" y="601.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="510.0" y1="613.5" x2="524.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="616.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">sleeve</text>
+<text x="517.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S</text>
+<text x="528.0" y="616.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="649.0" x2="495.0" y2="649.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="649.0" x2="543.0" y2="649.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="644.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="639.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R11  100k</text>
+<text x="471.0" y="652.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_IN</text>
+<text x="547.0" y="652.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_SUM</text>
+<line x1="475.0" y1="679.0" x2="495.0" y2="679.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="679.0" x2="543.0" y2="679.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="674.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="669.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R12  200k</text>
+<text x="471.0" y="682.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">VREF_N10</text>
+<text x="547.0" y="682.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_SUM</text>
+<line x1="475.0" y1="709.0" x2="495.0" y2="709.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="709.0" x2="543.0" y2="709.0" stroke="#222" stroke-width="1.2"/>
+<rect x="495.0" y="704.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="509.0" y="699.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R13  33k</text>
+<text x="471.0" y="712.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_SUM</text>
+<text x="547.0" y="712.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_ADC</text>
+<line x1="475.0" y1="739.0" x2="495.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="739.0" x2="543.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="739.0" x2="506.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="739.0" x2="523.0" y2="739.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="732.0" x2="506.0" y2="746.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="732.0" x2="512.0" y2="746.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="729.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C28  1n</text>
+<text x="471.0" y="742.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_SUM</text>
+<text x="547.0" y="742.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_ADC</text>
+<text x="764.0" y="565.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">U2</text>
+<text x="784.4" y="565.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">MCP6002</text>
+<rect x="764.0" y="573.0" width="150.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="764.0" y1="583.5" x2="750.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="768.0" y="586.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">OUT A</text>
+<text x="757.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="746.0" y="586.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_ADC</text>
+<line x1="764.0" y1="598.5" x2="750.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="768.0" y="601.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">IN A-</text>
+<text x="757.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="746.0" y="601.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV1_SUM</text>
+<line x1="764.0" y1="613.5" x2="750.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="768.0" y="616.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">IN A+</text>
+<text x="757.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="746.0" y="616.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="764.0" y1="628.5" x2="750.0" y2="628.5" stroke="#222" stroke-width="1.2"/>
+<text x="768.0" y="631.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">VSS</text>
+<text x="757.0" y="626.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="746.0" y="631.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="914.0" y1="583.5" x2="928.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="910.0" y="586.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">VDD</text>
+<text x="921.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">8</text>
+<text x="932.0" y="586.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="914.0" y1="598.5" x2="928.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="910.0" y="601.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">OUT B</text>
+<text x="921.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">7</text>
+<text x="932.0" y="601.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_ADC</text>
+<line x1="914.0" y1="613.5" x2="928.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="910.0" y="616.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">IN B-</text>
+<text x="921.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<text x="932.0" y="616.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">CV2_SUM</text>
+<line x1="914.0" y1="628.5" x2="928.0" y2="628.5" stroke="#222" stroke-width="1.2"/>
+<text x="910.0" y="631.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">IN B+</text>
+<text x="921.0" y="626.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<text x="932.0" y="631.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="805.0" y1="664.0" x2="825.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="853.0" y1="664.0" x2="873.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="825.0" y1="664.0" x2="836.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="842.0" y1="664.0" x2="853.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="836.0" y1="657.0" x2="836.0" y2="671.0" stroke="#222" stroke-width="2"/>
+<line x1="842.0" y1="657.0" x2="842.0" y2="671.0" stroke="#222" stroke-width="2"/>
+<text x="839.0" y="654.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C10  100n</text>
+<text x="801.0" y="667.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<text x="877.0" y="667.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<rect x="1018.0" y="519.0" width="990.0" height="239.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="1030.0" y="539.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">AUDIO OUTPUTS</text>
+<line x1="1149.0" y1="568.0" x2="1169.0" y2="568.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1197.0" y1="568.0" x2="1217.0" y2="568.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1169.0" y="563.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1183.0" y="558.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R14  22k</text>
+<text x="1145.0" y="571.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_OUT_L</text>
+<text x="1221.0" y="571.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_SUM</text>
+<line x1="1149.0" y1="598.0" x2="1169.0" y2="598.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1197.0" y1="598.0" x2="1217.0" y2="598.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1169.0" y="593.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1183.0" y="588.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R15  82k</text>
+<text x="1145.0" y="601.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_SUM</text>
+<text x="1221.0" y="601.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_AMP</text>
+<line x1="1149.0" y1="628.0" x2="1169.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1197.0" y1="628.0" x2="1217.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1169.0" y1="628.0" x2="1180.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1186.0" y1="628.0" x2="1197.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1180.0" y1="621.0" x2="1180.0" y2="635.0" stroke="#222" stroke-width="2"/>
+<line x1="1186.0" y1="621.0" x2="1186.0" y2="635.0" stroke="#222" stroke-width="2"/>
+<text x="1183.0" y="618.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C31  22p</text>
+<text x="1145.0" y="631.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_SUM</text>
+<text x="1221.0" y="631.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_AMP</text>
+<line x1="1149.0" y1="658.0" x2="1169.0" y2="658.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1197.0" y1="658.0" x2="1217.0" y2="658.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1169.0" y="653.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1183.0" y="648.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R16  1k</text>
+<text x="1145.0" y="661.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_AMP</text>
+<text x="1221.0" y="661.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUT_L</text>
+<text x="1088.0" y="685.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J6</text>
+<text x="1108.4" y="685.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">OUT L</text>
+<rect x="1088.0" y="693.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1184.0" y1="703.5" x2="1198.0" y2="703.5" stroke="#222" stroke-width="1.2"/>
+<text x="1180.0" y="706.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tip</text>
+<text x="1191.0" y="701.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">T</text>
+<text x="1202.0" y="706.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUT_L</text>
+<line x1="1184.0" y1="718.5" x2="1198.0" y2="718.5" stroke="#222" stroke-width="1.2"/>
+<text x="1180.0" y="721.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">normal</text>
+<text x="1191.0" y="716.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">TN</text>
+<line x1="1195.0" y1="715.5" x2="1201.0" y2="721.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1195.0" y1="721.5" x2="1201.0" y2="715.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1184.0" y1="733.5" x2="1198.0" y2="733.5" stroke="#222" stroke-width="1.2"/>
+<text x="1180.0" y="736.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">sleeve</text>
+<text x="1191.0" y="731.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S</text>
+<text x="1202.0" y="736.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1479.0" y1="568.0" x2="1499.0" y2="568.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="568.0" x2="1547.0" y2="568.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1499.0" y="563.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1513.0" y="558.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R17  22k</text>
+<text x="1475.0" y="571.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">SEED_OUT_R</text>
+<text x="1551.0" y="571.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_SUM</text>
+<line x1="1479.0" y1="598.0" x2="1499.0" y2="598.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="598.0" x2="1547.0" y2="598.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1499.0" y="593.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1513.0" y="588.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R18  82k</text>
+<text x="1475.0" y="601.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_SUM</text>
+<text x="1551.0" y="601.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_AMP</text>
+<line x1="1479.0" y1="628.0" x2="1499.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="628.0" x2="1547.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1499.0" y1="628.0" x2="1510.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1516.0" y1="628.0" x2="1527.0" y2="628.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1510.0" y1="621.0" x2="1510.0" y2="635.0" stroke="#222" stroke-width="2"/>
+<line x1="1516.0" y1="621.0" x2="1516.0" y2="635.0" stroke="#222" stroke-width="2"/>
+<text x="1513.0" y="618.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C32  22p</text>
+<text x="1475.0" y="631.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_SUM</text>
+<text x="1551.0" y="631.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_AMP</text>
+<line x1="1479.0" y1="658.0" x2="1499.0" y2="658.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1527.0" y1="658.0" x2="1547.0" y2="658.0" stroke="#222" stroke-width="1.2"/>
+<rect x="1499.0" y="653.0" width="28.0" height="10.0" fill="#fff" stroke="#222" stroke-width="1.2" rx="0"/>
+<text x="1513.0" y="648.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">R19  1k</text>
+<text x="1475.0" y="661.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_AMP</text>
+<text x="1551.0" y="661.3" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUT_R</text>
+<text x="1418.0" y="685.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">J7</text>
+<text x="1438.4" y="685.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">OUT R</text>
+<rect x="1418.0" y="693.0" width="96.0" height="51.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1514.0" y1="703.5" x2="1528.0" y2="703.5" stroke="#222" stroke-width="1.2"/>
+<text x="1510.0" y="706.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">tip</text>
+<text x="1521.0" y="701.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">T</text>
+<text x="1532.0" y="706.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUT_R</text>
+<line x1="1514.0" y1="718.5" x2="1528.0" y2="718.5" stroke="#222" stroke-width="1.2"/>
+<text x="1510.0" y="721.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">normal</text>
+<text x="1521.0" y="716.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">TN</text>
+<line x1="1525.0" y1="715.5" x2="1531.0" y2="721.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1525.0" y1="721.5" x2="1531.0" y2="715.5" stroke="#222" stroke-width="1.2"/>
+<line x1="1514.0" y1="733.5" x2="1528.0" y2="733.5" stroke="#222" stroke-width="1.2"/>
+<text x="1510.0" y="736.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">sleeve</text>
+<text x="1521.0" y="731.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">S</text>
+<text x="1532.0" y="736.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="1768.0" y="565.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">U1</text>
+<text x="1788.4" y="565.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">TL072</text>
+<rect x="1768.0" y="573.0" width="150.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="1768.0" y1="583.5" x2="1754.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="1772.0" y="586.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">OUT A</text>
+<text x="1761.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="1750.0" y="586.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_AMP</text>
+<line x1="1768.0" y1="598.5" x2="1754.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="1772.0" y="601.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">IN A-</text>
+<text x="1761.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="1750.0" y="601.8" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTL_SUM</text>
+<line x1="1768.0" y1="613.5" x2="1754.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="1772.0" y="616.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">IN A+</text>
+<text x="1761.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="1750.0" y="616.8" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1768.0" y1="628.5" x2="1754.0" y2="628.5" stroke="#222" stroke-width="1.2"/>
+<text x="1772.0" y="631.5" font-size="8.5" text-anchor="start" fill="#444" font-weight="normal">V-</text>
+<text x="1761.0" y="626.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">4</text>
+<text x="1750.0" y="631.8" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<line x1="1918.0" y1="583.5" x2="1932.0" y2="583.5" stroke="#222" stroke-width="1.2"/>
+<text x="1914.0" y="586.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">V+</text>
+<text x="1925.0" y="581.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">8</text>
+<text x="1936.0" y="586.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<line x1="1918.0" y1="598.5" x2="1932.0" y2="598.5" stroke="#222" stroke-width="1.2"/>
+<text x="1914.0" y="601.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">OUT B</text>
+<text x="1925.0" y="596.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">7</text>
+<text x="1936.0" y="601.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_AMP</text>
+<line x1="1918.0" y1="613.5" x2="1932.0" y2="613.5" stroke="#222" stroke-width="1.2"/>
+<text x="1914.0" y="616.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">IN B-</text>
+<text x="1925.0" y="611.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">6</text>
+<text x="1936.0" y="616.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">OUTR_SUM</text>
+<line x1="1918.0" y1="628.5" x2="1932.0" y2="628.5" stroke="#222" stroke-width="1.2"/>
+<text x="1914.0" y="631.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">IN B+</text>
+<text x="1925.0" y="626.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">5</text>
+<text x="1936.0" y="631.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1809.0" y1="664.0" x2="1829.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1857.0" y1="664.0" x2="1877.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1829.0" y1="664.0" x2="1840.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1846.0" y1="664.0" x2="1857.0" y2="664.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1840.0" y1="657.0" x2="1840.0" y2="671.0" stroke="#222" stroke-width="2"/>
+<line x1="1846.0" y1="657.0" x2="1846.0" y2="671.0" stroke="#222" stroke-width="2"/>
+<text x="1843.0" y="654.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C29  100n</text>
+<text x="1805.0" y="667.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+12V</text>
+<text x="1881.0" y="667.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="1809.0" y1="694.0" x2="1829.0" y2="694.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1857.0" y1="694.0" x2="1877.0" y2="694.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1829.0" y1="694.0" x2="1840.0" y2="694.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1846.0" y1="694.0" x2="1857.0" y2="694.0" stroke="#222" stroke-width="1.2"/>
+<line x1="1840.0" y1="687.0" x2="1840.0" y2="701.0" stroke="#222" stroke-width="2"/>
+<line x1="1846.0" y1="687.0" x2="1846.0" y2="701.0" stroke="#222" stroke-width="2"/>
+<text x="1843.0" y="684.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C30  100n</text>
+<text x="1805.0" y="697.3" font-size="9.5" text-anchor="end" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="1881.0" y="697.3" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">-12V</text>
+<rect x="14.0" y="772.0" width="990.0" height="446.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="26.0" y="792.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">POTS</text>
+<line x1="145.0" y1="821.0" x2="165.0" y2="821.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="821.0" x2="213.0" y2="821.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="821.0" x2="176.0" y2="821.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="821.0" x2="193.0" y2="821.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="814.0" x2="176.0" y2="828.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="814.0" x2="182.0" y2="828.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="811.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C11  1u</text>
+<text x="141.0" y="824.3" font-size="9.5" text-anchor="end" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<text x="217.0" y="824.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="84.0" y="848.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV1</text>
+<text x="111.6" y="848.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin WAVE</text>
+<rect x="84.0" y="856.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="180.0" y1="866.5" x2="194.0" y2="866.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="869.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="187.0" y="864.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="198.0" y="869.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="881.5" x2="194.0" y2="881.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="884.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="187.0" y="879.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="198.0" y="884.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_WAVE</text>
+<line x1="180.0" y1="896.5" x2="194.0" y2="896.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="899.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="187.0" y="894.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="198.0" y="899.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="180.0" y1="911.5" x2="194.0" y2="911.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="914.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="187.0" y="909.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="198.0" y="914.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="947.0" x2="165.0" y2="947.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="947.0" x2="213.0" y2="947.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="947.0" x2="176.0" y2="947.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="947.0" x2="193.0" y2="947.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="940.0" x2="176.0" y2="954.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="940.0" x2="182.0" y2="954.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="937.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C18  100n</text>
+<text x="141.0" y="950.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_WAVE</text>
+<text x="217.0" y="950.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="84.0" y="974.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV2</text>
+<text x="111.6" y="974.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin CUTOFF</text>
+<rect x="84.0" y="982.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="180.0" y1="992.5" x2="194.0" y2="992.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="995.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="187.0" y="990.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="198.0" y="995.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="1007.5" x2="194.0" y2="1007.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1010.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="187.0" y="1005.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="198.0" y="1010.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_CUTOFF</text>
+<line x1="180.0" y1="1022.5" x2="194.0" y2="1022.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1025.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="187.0" y="1020.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="198.0" y="1025.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="180.0" y1="1037.5" x2="194.0" y2="1037.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1040.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="187.0" y="1035.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="198.0" y="1040.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="1073.0" x2="165.0" y2="1073.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="1073.0" x2="213.0" y2="1073.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="1073.0" x2="176.0" y2="1073.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="1073.0" x2="193.0" y2="1073.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="1066.0" x2="176.0" y2="1080.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="1066.0" x2="182.0" y2="1080.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="1063.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C19  100n</text>
+<text x="141.0" y="1076.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_CUTOFF</text>
+<text x="217.0" y="1076.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="84.0" y="1100.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV3</text>
+<text x="111.6" y="1100.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin RESO</text>
+<rect x="84.0" y="1108.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="180.0" y1="1118.5" x2="194.0" y2="1118.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1121.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="187.0" y="1116.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="198.0" y="1121.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="180.0" y1="1133.5" x2="194.0" y2="1133.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1136.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="187.0" y="1131.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="198.0" y="1136.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RESO</text>
+<line x1="180.0" y1="1148.5" x2="194.0" y2="1148.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1151.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="187.0" y="1146.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="198.0" y="1151.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="180.0" y1="1163.5" x2="194.0" y2="1163.5" stroke="#222" stroke-width="1.2"/>
+<text x="176.0" y="1166.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="187.0" y="1161.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="198.0" y="1166.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="145.0" y1="1199.0" x2="165.0" y2="1199.0" stroke="#222" stroke-width="1.2"/>
+<line x1="193.0" y1="1199.0" x2="213.0" y2="1199.0" stroke="#222" stroke-width="1.2"/>
+<line x1="165.0" y1="1199.0" x2="176.0" y2="1199.0" stroke="#222" stroke-width="1.2"/>
+<line x1="182.0" y1="1199.0" x2="193.0" y2="1199.0" stroke="#222" stroke-width="1.2"/>
+<line x1="176.0" y1="1192.0" x2="176.0" y2="1206.0" stroke="#222" stroke-width="2"/>
+<line x1="182.0" y1="1192.0" x2="182.0" y2="1206.0" stroke="#222" stroke-width="2"/>
+<text x="179.0" y="1189.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C20  100n</text>
+<text x="141.0" y="1202.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RESO</text>
+<text x="217.0" y="1202.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="414.0" y="818.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV4</text>
+<text x="441.6" y="818.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin ATTACK</text>
+<rect x="414.0" y="826.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="510.0" y1="836.5" x2="524.0" y2="836.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="839.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="517.0" y="834.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="528.0" y="839.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="510.0" y1="851.5" x2="524.0" y2="851.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="854.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="517.0" y="849.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="528.0" y="854.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ATTACK</text>
+<line x1="510.0" y1="866.5" x2="524.0" y2="866.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="869.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="517.0" y="864.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="528.0" y="869.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="510.0" y1="881.5" x2="524.0" y2="881.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="884.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="517.0" y="879.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="528.0" y="884.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="917.0" x2="495.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="917.0" x2="543.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="917.0" x2="506.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="917.0" x2="523.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="910.0" x2="506.0" y2="924.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="910.0" x2="512.0" y2="924.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="907.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C21  100n</text>
+<text x="471.0" y="920.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ATTACK</text>
+<text x="547.0" y="920.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="414.0" y="944.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV5</text>
+<text x="441.6" y="944.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin DECAY</text>
+<rect x="414.0" y="952.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="510.0" y1="962.5" x2="524.0" y2="962.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="965.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="517.0" y="960.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="528.0" y="965.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="510.0" y1="977.5" x2="524.0" y2="977.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="980.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="517.0" y="975.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="528.0" y="980.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_DECAY</text>
+<line x1="510.0" y1="992.5" x2="524.0" y2="992.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="995.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="517.0" y="990.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="528.0" y="995.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="510.0" y1="1007.5" x2="524.0" y2="1007.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="1010.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="517.0" y="1005.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="528.0" y="1010.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="1043.0" x2="495.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="1043.0" x2="543.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="1043.0" x2="506.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="1043.0" x2="523.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="1036.0" x2="506.0" y2="1050.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="1036.0" x2="512.0" y2="1050.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="1033.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C22  100n</text>
+<text x="471.0" y="1046.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_DECAY</text>
+<text x="547.0" y="1046.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="414.0" y="1070.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV6</text>
+<text x="441.6" y="1070.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin SUSTAIN</text>
+<rect x="414.0" y="1078.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="510.0" y1="1088.5" x2="524.0" y2="1088.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="1091.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="517.0" y="1086.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="528.0" y="1091.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="510.0" y1="1103.5" x2="524.0" y2="1103.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="1106.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="517.0" y="1101.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="528.0" y="1106.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_SUSTAIN</text>
+<line x1="510.0" y1="1118.5" x2="524.0" y2="1118.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="1121.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="517.0" y="1116.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="528.0" y="1121.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="510.0" y1="1133.5" x2="524.0" y2="1133.5" stroke="#222" stroke-width="1.2"/>
+<text x="506.0" y="1136.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="517.0" y="1131.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="528.0" y="1136.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="475.0" y1="1169.0" x2="495.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="523.0" y1="1169.0" x2="543.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="495.0" y1="1169.0" x2="506.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="512.0" y1="1169.0" x2="523.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="506.0" y1="1162.0" x2="506.0" y2="1176.0" stroke="#222" stroke-width="2"/>
+<line x1="512.0" y1="1162.0" x2="512.0" y2="1176.0" stroke="#222" stroke-width="2"/>
+<text x="509.0" y="1159.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C23  100n</text>
+<text x="471.0" y="1172.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_SUSTAIN</text>
+<text x="547.0" y="1172.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="744.0" y="818.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV7</text>
+<text x="771.6" y="818.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin RELEASE</text>
+<rect x="744.0" y="826.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="840.0" y1="836.5" x2="854.0" y2="836.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="839.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="847.0" y="834.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="858.0" y="839.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="840.0" y1="851.5" x2="854.0" y2="851.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="854.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="847.0" y="849.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="858.0" y="854.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RELEASE</text>
+<line x1="840.0" y1="866.5" x2="854.0" y2="866.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="869.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="847.0" y="864.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="858.0" y="869.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="840.0" y1="881.5" x2="854.0" y2="881.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="884.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="847.0" y="879.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="858.0" y="884.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="805.0" y1="917.0" x2="825.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="853.0" y1="917.0" x2="873.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="825.0" y1="917.0" x2="836.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="842.0" y1="917.0" x2="853.0" y2="917.0" stroke="#222" stroke-width="1.2"/>
+<line x1="836.0" y1="910.0" x2="836.0" y2="924.0" stroke="#222" stroke-width="2"/>
+<line x1="842.0" y1="910.0" x2="842.0" y2="924.0" stroke="#222" stroke-width="2"/>
+<text x="839.0" y="907.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C24  100n</text>
+<text x="801.0" y="920.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_RELEASE</text>
+<text x="877.0" y="920.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="744.0" y="944.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV8</text>
+<text x="771.6" y="944.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin ENVAMT</text>
+<rect x="744.0" y="952.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="840.0" y1="962.5" x2="854.0" y2="962.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="965.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="847.0" y="960.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="858.0" y="965.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="840.0" y1="977.5" x2="854.0" y2="977.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="980.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="847.0" y="975.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="858.0" y="980.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ENVAMT</text>
+<line x1="840.0" y1="992.5" x2="854.0" y2="992.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="995.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="847.0" y="990.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="858.0" y="995.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="840.0" y1="1007.5" x2="854.0" y2="1007.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="1010.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="847.0" y="1005.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="858.0" y="1010.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="805.0" y1="1043.0" x2="825.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="853.0" y1="1043.0" x2="873.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="825.0" y1="1043.0" x2="836.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="842.0" y1="1043.0" x2="853.0" y2="1043.0" stroke="#222" stroke-width="1.2"/>
+<line x1="836.0" y1="1036.0" x2="836.0" y2="1050.0" stroke="#222" stroke-width="2"/>
+<line x1="842.0" y1="1036.0" x2="842.0" y2="1050.0" stroke="#222" stroke-width="2"/>
+<text x="839.0" y="1033.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C25  100n</text>
+<text x="801.0" y="1046.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_ENVAMT</text>
+<text x="877.0" y="1046.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<text x="744.0" y="1070.0" font-size="11" text-anchor="start" fill="#222" font-weight="bold">RV9</text>
+<text x="771.6" y="1070.0" font-size="10" text-anchor="start" fill="#222" font-weight="normal">10k lin REVERB</text>
+<rect x="744.0" y="1078.0" width="96.0" height="66.0" fill="#fffdf3" stroke="#222" stroke-width="1.2" rx="0"/>
+<line x1="840.0" y1="1088.5" x2="854.0" y2="1088.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="1091.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">ccw</text>
+<text x="847.0" y="1086.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">1</text>
+<text x="858.0" y="1091.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="840.0" y1="1103.5" x2="854.0" y2="1103.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="1106.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">wiper</text>
+<text x="847.0" y="1101.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">2</text>
+<text x="858.0" y="1106.8" font-size="9.5" text-anchor="start" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_REVERB</text>
+<line x1="840.0" y1="1118.5" x2="854.0" y2="1118.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="1121.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">cw</text>
+<text x="847.0" y="1116.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">3</text>
+<text x="858.0" y="1121.8" font-size="9.5" text-anchor="start" fill="#b3261e" font-weight="bold" font-family="Menlo,Consolas,monospace">+3V3A</text>
+<line x1="840.0" y1="1133.5" x2="854.0" y2="1133.5" stroke="#222" stroke-width="1.2"/>
+<text x="836.0" y="1136.5" font-size="8.5" text-anchor="end" fill="#444" font-weight="normal">frame</text>
+<text x="847.0" y="1131.0" font-size="7" text-anchor="middle" fill="#888" font-weight="normal">MP</text>
+<text x="858.0" y="1136.8" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<line x1="805.0" y1="1169.0" x2="825.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="853.0" y1="1169.0" x2="873.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="825.0" y1="1169.0" x2="836.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="842.0" y1="1169.0" x2="853.0" y2="1169.0" stroke="#222" stroke-width="1.2"/>
+<line x1="836.0" y1="1162.0" x2="836.0" y2="1176.0" stroke="#222" stroke-width="2"/>
+<line x1="842.0" y1="1162.0" x2="842.0" y2="1176.0" stroke="#222" stroke-width="2"/>
+<text x="839.0" y="1159.0" font-size="9" text-anchor="middle" fill="#222" font-weight="normal">C26  100n</text>
+<text x="801.0" y="1172.3" font-size="9.5" text-anchor="end" fill="#17497f" font-weight="normal" font-family="Menlo,Consolas,monospace">POT_REVERB</text>
+<text x="877.0" y="1172.3" font-size="9.5" text-anchor="start" fill="#6b7280" font-weight="normal" font-family="Menlo,Consolas,monospace">GND</text>
+<rect x="1018.0" y="772.0" width="990.0" height="446.0" fill="#f6f7f9" stroke="#c5c9d0" stroke-width="1.2" rx="6"/>
+<text x="1030.0" y="792.0" font-size="12" text-anchor="start" fill="#333" font-weight="bold">NOTES</text>
+<text x="1030.0" y="816.0" font-size="10" text-anchor="start" fill="#222" font-weight="bold">Checks run by hw/netlist.py</text>
+<text x="1030.0" y="832.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  every net joins at least two pins</text>
+<text x="1030.0" y="846.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  no net has two outputs</text>
+<text x="1030.0" y="860.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  every input pin has something driving it</text>
+<text x="1030.0" y="874.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  every supply pin has a capacitor to ground</text>
+<text x="1030.0" y="888.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  open-collector outputs have a pull-up</text>
+<text x="1030.0" y="902.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  polarised capacitors are the right way round</text>
+<text x="1030.0" y="916.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  every op-amp has a feedback resistor from output to inverting input</text>
+<text x="1030.0" y="930.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  Seed analog pins never connect straight to a 12 V rail</text>
+<text x="1030.0" y="944.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  CV pin voltage at -5 / 0 / +5 V in: 3.30 / 1.65 / 0.00 V</text>
+<text x="1030.0" y="958.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  CV low-pass corner: 4.8 kHz</text>
+<text x="1030.0" y="972.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  audio out gain, level for a 1 V RMS Seed: x3.71, 10.5 V peak to peak</text>
+<text x="1030.0" y="986.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  audio out bass corner (Seed&#x27;s 2.2 uF into our load): 4.8 Hz</text>
+<text x="1030.0" y="1000.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  audio out treble corner: 88 kHz</text>
+<text x="1030.0" y="1014.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  MIDI LED current from a 5 V sender (needs 1.6 mA): 5.8 mA</text>
+<text x="1030.0" y="1028.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  optocoupler output sink current (max 16 mA): 12.2 mA</text>
+<text x="1030.0" y="1042.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  Seed VIN at an estimated 150 mA (allowed 4 to 17 V): 10.7 V</text>
+<text x="1030.0" y="1056.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  -10 V reference bias at a low -11.4 V rail (needs 0.1 mA): 0.45 mA</text>
+<text x="1030.0" y="1070.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">PASS  load on the Seed&#x27;s analog 3.3 V: 3.3 mA</text>
+<text x="1538.0" y="816.0" font-size="10" text-anchor="start" fill="#222" font-weight="bold">Reading this drawing</text>
+<text x="1538.0" y="832.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">Pins that carry the same net name are connected. A cross marks a pin left</text>
+<text x="1538.0" y="846.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">unconnected on purpose.</text>
+<text x="1538.0" y="860.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">Generated from hw/netlist.py. The KiCad project in hw/kicad has the same netlist.</text>
+<text x="1538.0" y="874.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">A1 pin numbers are the Daisy Seed&#x27;s own 1 to 40 (pins 1 and 40 at the USB end).</text>
+<text x="1538.0" y="888.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">R15 and R18 set the output level. Fix them after measuring the Seed&#x27;s output.</text>
+<text x="1538.0" y="902.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">Both CV stages and both output stages invert. Firmware flips the sign.</text>
+<text x="1538.0" y="916.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">J3 pin order varies between OLED modules (some swap GND and VCC). Check the</text>
+<text x="1538.0" y="930.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">module you buy before ordering boards.</text>
+<text x="1538.0" y="944.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">Spare Seed pins (D4 to D6, D12, D26, D27, A11): add test pads during layout.</text>
+<text x="1538.0" y="958.0" font-size="9.5" text-anchor="start" fill="#222" font-weight="normal">MIDI jack sleeve reaches ground only through C15, as in the reference design.</text>
+</svg>

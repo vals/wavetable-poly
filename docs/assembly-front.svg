@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 824" width="460" height="824">
+<rect width="460" height="824" fill="#ffffff"/>
+<text x="56" y="26" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1f2933">Front</text>
+<text x="56" y="44" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#5b6770">Outlines: parts fitted on this side. Orange dots: joints you solder on this side.</text>
+<rect x="56.0" y="64.0" width="348.0" height="648.0" rx="2" fill="#f7f9f8" stroke="#1f2933" stroke-width="1.5"/>
+<rect x="63.5" y="68.5" width="212.4" height="201.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<rect x="76.7" y="102.4" width="186.0" height="103.2" rx="1.5" fill="#ffffff" stroke="#5b6770" stroke-width="1" stroke-dasharray="3 2"/>
+<text x="213.2" y="142.3" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933" text-anchor="middle" font-weight="bold">DISPLAY</text>
+<text x="213.2" y="156.1" font-family="Helvetica, Arial, sans-serif" font-size="8" fill="#5b6770" text-anchor="middle">(lit area dashed)</text>
+<rect x="121.0" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="136.2" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="151.5" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="166.7" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="181.9" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="197.2" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="212.4" y="77.5" width="6.0" height="6.0" rx="0" fill="#1f2933" stroke="#1f2933" stroke-width="0.5"/>
+<rect x="83.6" y="156.9" width="80.2" height="34.4" rx="1.5" fill="none" stroke="#c2410c" stroke-width="1" stroke-dasharray="3 2"/>
+<circle cx="93.2" cy="166.5" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="93.2" cy="181.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="108.4" cy="166.5" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="108.4" cy="181.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="123.7" cy="166.5" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="123.7" cy="181.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="138.9" cy="166.5" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="138.9" cy="181.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="154.1" cy="166.5" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="154.1" cy="181.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="295.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="311.0" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="326.2" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="341.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="356.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="371.9" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="387.2" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="402.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="417.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="432.9" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="448.1" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="463.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="478.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="493.8" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="509.1" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="524.3" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="539.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="554.8" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="570.0" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="275.7" cy="585.3" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="585.3" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="570.0" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="554.8" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="539.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="524.3" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="509.1" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="493.8" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="478.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="463.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="448.1" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="432.9" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="417.6" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="402.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="387.2" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="371.9" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="356.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="341.4" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="326.2" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="311.0" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<circle cx="184.3" cy="295.7" r="3.3" fill="#c2410c" stroke="none" stroke-width="1.2"/>
+<rect x="87.8" y="290.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="122.0" cy="326.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="122.0" y="363.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">WAVE</text>
+<rect x="195.8" y="290.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="230.0" cy="326.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="230.0" y="363.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">CUTOFF</text>
+<rect x="303.8" y="290.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="338.0" cy="326.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="338.0" y="363.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">RESO</text>
+<rect x="87.8" y="389.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="122.0" cy="425.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="122.0" y="462.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">ATTACK</text>
+<rect x="195.8" y="389.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="230.0" cy="425.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="230.0" y="462.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">DECAY</text>
+<rect x="303.8" y="389.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="338.0" cy="425.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="338.0" y="462.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">SUSTAIN</text>
+<rect x="87.8" y="488.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="122.0" cy="524.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="122.0" y="561.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">RELEASE</text>
+<rect x="195.8" y="488.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="230.0" cy="524.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="230.0" y="561.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">ENV AMT</text>
+<rect x="303.8" y="488.5" width="68.4" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="338.0" cy="524.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="338.0" y="561.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">REVERB</text>
+<rect x="65.0" y="614.5" width="54.0" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="92.0" cy="650.5" r="10.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="92.0" y="687.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">MIDI</text>
+<rect x="134.0" y="614.5" width="54.0" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="161.0" cy="650.5" r="10.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="161.0" y="687.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">CV 1</text>
+<rect x="203.0" y="614.5" width="54.0" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="230.0" cy="650.5" r="10.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="230.0" y="687.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">CV 2</text>
+<rect x="272.0" y="614.5" width="54.0" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="299.0" cy="650.5" r="10.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="299.0" y="687.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">OUT L</text>
+<rect x="341.0" y="614.5" width="54.0" height="81.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="368.0" cy="650.5" r="10.8" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="368.0" y="687.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">OUT R</text>
+<rect x="302.6" y="86.5" width="79.2" height="96.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="342.2" cy="134.5" r="18.0" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="342.2" y="171.7" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">SELECT</text>
+<rect x="321.2" y="209.5" width="42.0" height="42.0" rx="1.5" fill="#e6edf5" stroke="#1f2933" stroke-width="1.2"/>
+<circle cx="342.2" cy="230.5" r="10.5" fill="#ffffff" stroke="#1f2933" stroke-width="1.2"/>
+<text x="342.2" y="263.5" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#1f2933" text-anchor="middle">BACK</text>
+<circle cx="179.3" cy="174.1" r="9" fill="#1d4ed8"/><text x="179.3" y="177.9" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="184.3" cy="600.9" r="9" fill="#1d4ed8"/><text x="184.3" y="604.7" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="275.7" cy="600.9" r="9" fill="#1d4ed8"/><text x="275.7" y="604.7" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="249.8" cy="246.1" r="9" fill="#1d4ed8"/><text x="249.8" y="249.9" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="390.2" cy="425.5" r="9" fill="#1d4ed8"/><text x="390.2" y="429.3" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="65.0" cy="736.0" r="9" fill="#1d4ed8"/><text x="65.0" y="739.8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<text x="82" y="740" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933">Power header: fitted on the rear, soldered here, under the display</text>
+<circle cx="65.0" cy="758.0" r="9" fill="#1d4ed8"/><text x="65.0" y="761.8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<text x="82" y="762" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933">Seed sockets: fitted on the rear, soldered here</text>
+<circle cx="65.0" cy="780.0" r="9" fill="#1d4ed8"/><text x="65.0" y="783.8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<text x="82" y="784" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933">Display, on its raised pin header</text>
+<circle cx="65.0" cy="802.0" r="9" fill="#1d4ed8"/><text x="65.0" y="805.8" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<text x="82" y="806" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1f2933">Button, encoder, pots and jacks: soldered on the rear, panel on</text>
+</svg>

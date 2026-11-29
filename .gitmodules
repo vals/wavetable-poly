@@ -1,0 +1,3 @@
+[submodule "firmware/third_party/libDaisy"]
+	path = firmware/third_party/libDaisy
+	url = https://github.com/electro-smith/libDaisy.git

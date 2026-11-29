@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "date": "2026-11-18T11:41:16",
+    "generator": "KiCad 10.0.8",
+    "project": "wavetable-poly-panel",
+    "board_name": "wavetable-poly-panel"
+  },
+  "board": {
+    "has_outline": true,
+    "width": "60.6000 mm",
+    "height": "128.5000 mm",
+    "area": "7787.10 mm²",
+    "front_component_density": "8.27",
+    "back_component_density": "8.27",
+    "front_copper_area": "643.617 mm²",
+    "back_copper_area": "643.617 mm²",
+    "min_track_clearance": "2147.4836 mm",
+    "min_track_width": "2147.4836 mm",
+    "min_drill_diameter": "4.5000 mm",
+    "board_thickness": "1.6000 mm",
+    "front_footprint_area": "643.801 mm²",
+    "back_footprint_area": "643.801 mm²",
+    "front_footprint_density": "8.27",
+    "back_footprint_density": "8.27"
+  },
+  "pads": {
+    "through_hole": 0,
+    "smd": 0,
+    "connector": 0,
+    "npth": 20,
+    "castellated": 0,
+    "press_fit": 0
+  },
+  "vias": {
+    "through": 0,
+    "blind": 0,
+    "buried": 0,
+    "micro": 0
+  },
+  "components": {
+    "tht": {
+      "front": 0,
+      "back": 0,
+      "total": 0
+    },
+    "smd": {
+      "front": 0,
+      "back": 0,
+      "total": 0
+    },
+    "unspecified": {
+      "front": 20,
+      "back": 0,
+      "total": 20
+    },
+    "total": {
+      "front": 20,
+      "back": 0,
+      "total": 20
+    }
+  },
+  "drill_holes": [
+    {
+      "count": 9,
+      "shape": "Round",
+      "x_size": "7.3000 mm",
+      "y_size": "7.3000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 5,
+      "shape": "Round",
+      "x_size": "6.3000 mm",
+      "y_size": "6.3000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 4,
+      "shape": "Slot",
+      "x_size": "5.0000 mm",
+      "y_size": "3.2000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 1,
+      "shape": "Round",
+      "x_size": "4.5000 mm",
+      "y_size": "4.5000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    },
+    {
+      "count": 1,
+      "shape": "Round",
+      "x_size": "7.5000 mm",
+      "y_size": "7.5000 mm",
+      "plated": false,
+      "source": "Pad",
+      "start_layer": "F.Cu",
+      "stop_layer": "B.Cu"
+    }
+  ]
+}

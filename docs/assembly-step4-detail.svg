@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455 252" width="455" height="252"><title>Step 4: the two spacers, from the side</title><rect width="455" height="252" fill="#ffffff"/><rect x="18.0" y="190.0" width="385.0" height="16.0" fill="#e4eee6" stroke="#27323d" stroke-width="1.1"/>
+<rect x="50.0" y="184.0" width="5.0" height="38.0" fill="#a3adb8" stroke="#27323d" stroke-width="0.8"/>
+<rect x="40.0" y="164.6" width="25.4" height="25.4" fill="#ffffff" stroke="#27323d" stroke-width="1.1"/>
+<rect x="40.0" y="139.2" width="25.4" height="25.4" fill="#dbe6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="30.0" y="127.2" width="335.0" height="12.0" fill="#dbe6ff" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="50.0" y="105.2" width="5.0" height="22.0" fill="#a3adb8" stroke="#27323d" stroke-width="0.8"/>
+<rect x="82.0" y="112.2" width="273.0" height="15.0" fill="#f6f8fb" stroke="#1d4ed8" stroke-width="1.4"/>
+<rect x="160.0" y="175.0" width="6.0" height="15.0" fill="#7b8792" stroke="#27323d" stroke-width="0.8"/>
+<rect x="185.4" y="175.0" width="6.0" height="15.0" fill="#7b8792" stroke="#27323d" stroke-width="0.8"/>
+<rect x="210.8" y="175.0" width="6.0" height="15.0" fill="#7b8792" stroke="#27323d" stroke-width="0.8"/>
+<rect x="236.2" y="175.0" width="6.0" height="15.0" fill="#7b8792" stroke="#27323d" stroke-width="0.8"/>
+<rect x="261.6" y="175.0" width="6.0" height="15.0" fill="#7b8792" stroke="#27323d" stroke-width="0.8"/>
+<line x1="383.0" y1="139.2" x2="383.0" y2="190" stroke="#1d4ed8" stroke-width="1.4"/>
+<line x1="378.0" y1="139.2" x2="388.0" y2="139.2" stroke="#1d4ed8" stroke-width="1.4"/>
+<line x1="378.0" y1="190" x2="388.0" y2="190" stroke="#1d4ed8" stroke-width="1.4"/>
+<text x="392.0" y="168.6" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d4ed8" text-anchor="start" font-weight="bold">5 mm</text>
+<text x="90.0" y="100.2" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d4ed8" text-anchor="start" font-weight="bold">display, glass up</text>
+<line x1="65.4" y1="151.9" x2="108.0" y2="145.9" stroke="#1d4ed8" stroke-width="0.9"/><circle cx="65.4" cy="151.9" r="1.8" fill="#1d4ed8"/>
+<text x="112.0" y="149.9" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1d4ed8" text-anchor="start">second spacer, from a spare strip</text>
+<line x1="65.4" y1="177.3" x2="88.0" y2="226.0" stroke="#27323d" stroke-width="0.9"/><circle cx="65.4" cy="177.3" r="1.8" fill="#27323d"/>
+<text x="74.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#27323d" text-anchor="start">the strip's own spacer</text>
+<line x1="264.6" y1="182.5" x2="292.0" y2="226.0" stroke="#27323d" stroke-width="0.9"/><circle cx="264.6" cy="182.5" r="1.8" fill="#27323d"/>
+<text x="252.0" y="242.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#27323d" text-anchor="start">power header pins</text>
+<text x="140.0" y="202.5" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#6b7884" text-anchor="start">main board</text>
+<text x="18.0" y="20.0" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#27323d" text-anchor="start" font-weight="bold">Side view</text></svg>

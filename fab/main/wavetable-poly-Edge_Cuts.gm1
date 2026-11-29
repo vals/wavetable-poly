@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-11-18T11:41:14-08:00*%
+%TF.ProjectId,wavetable-poly,77617665-7461-4626-9c65-2d706f6c792e,0.1*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-11-18 11:41:14*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.100000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X101300000Y-50250000D02*
+X159300000Y-50250000D01*
+X159300000Y-158250000D01*
+X101300000Y-158250000D01*
+X101300000Y-50250000D01*
+M02*

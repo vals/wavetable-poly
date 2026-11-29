@@ -1,0 +1,34 @@
+Qty,References,Value,Part,Footprint
+18,C1 C4 C9 C10 C12 C13 C15 C18 C19 C20 C21 C22 C23 C24 C25 C26 C29 C30,100n,YAGEO CC0603KRX7R9BB104,Capacitor_SMD:C_0603_1608Metric
+3,C2 C5 C14,10u,Samsung CL31A106KBHNNNE,Capacitor_SMD:C_1206_3216Metric
+1,C11,1u,Samsung CL10A105KB8NNNC,Capacitor_SMD:C_0603_1608Metric
+2,C16 C17,10n,FH 0603B103K500NT,Capacitor_SMD:C_0603_1608Metric
+2,C27 C28,1n,FH 0603CG102J500NT,Capacitor_SMD:C_0603_1608Metric
+2,C31 C32,22p,Samsung CL10C220JB8NNNC,Capacitor_SMD:C_0603_1608Metric
+4,C3 C6 C7 C8,100u,CX RVT1E101M0607VG,Capacitor_SMD:CP_Elec_6.3x7.7
+3,D1 D2 D3,Schottky 1A,MDD B5819WS,Diode_SMD:D_SOD-323
+2,FB1 FB2,600R@100MHz,FH CBW160808U601T,Inductor_SMD:L_0603_1608Metric
+1,J1,Eurorack power 2x5,2x5 shrouded header 2.54 mm,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+1,J2,MIDI IN (TRS A),Thonkiconn PJ366ST,wavetable-poly:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical_CircularHoles
+1,J3,OLED 1.3in SPI,"Pololu 3761 (1.3in SH1106 SPI OLED) or identical, on a raised pin header",wavetable-poly:OLED_1.3in_SPI_7pin_Socket
+4,J4 J5 J6 J7,3.5 mm mono jack,Thonkiconn PJ398SM,Connector_Audio:Jack_3.5mm_QingPu_WQP-PJ398SM_Vertical_CircularHoles
+2,R1 R2,3R3,Vishay CRCW08053R30FKEAHP,Resistor_SMD:R_0805_2012Metric
+1,R3,2k,UNI-ROYAL 0603WAF2001T5E,Resistor_SMD:R_0603_1608Metric
+1,R4,220R,UNI-ROYAL 0603WAF2200T5E,Resistor_SMD:R_0603_1608Metric
+1,R5,270R,UNI-ROYAL 0603WAF2700T5E,Resistor_SMD:R_0603_1608Metric
+2,R6 R7,47R,UNI-ROYAL 0603WAF470JT5E,Resistor_SMD:R_0603_1608Metric
+2,R8 R11,100k,UNI-ROYAL 0603WAF1003T5E,Resistor_SMD:R_0603_1608Metric
+2,R9 R12,200k,UNI-ROYAL 0603WAF2003T5E,Resistor_SMD:R_0603_1608Metric
+2,R10 R13,33k,UNI-ROYAL 0603WAF3302T5E,Resistor_SMD:R_0603_1608Metric
+2,R14 R17,22k,UNI-ROYAL 0603WAF2202T5E,Resistor_SMD:R_0603_1608Metric
+2,R15 R18,82k,UNI-ROYAL 0603WAF8202T5E,Resistor_SMD:R_0603_1608Metric
+2,R16 R19,1k,UNI-ROYAL 0603WAF1001T5E,Resistor_SMD:R_0603_1608Metric
+9,RV1 RV2 RV3 RV4 RV5 RV6 RV7 RV8 RV9,10k lin,Alpha RD901F-40-15F-B10K-00D,wavetable-poly:Potentiometer_Alpha_RD901F-40-00D_Single_Vertical_MP
+1,SW1,EC11 encoder,"Alps EC11E15244G1 or same heights: with switch, 20 mm D-shaft",wavetable-poly:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm_LongSlots
+1,SW2,BACK button,"6x6 mm tactile switch, 13 mm tall",Button_Switch_THT:SW_PUSH_6mm_H13mm
+1,TP1,MIDI TX pad,,TestPoint:TestPoint_Pad_D1.5mm
+1,A1,Daisy Seed,"Daisy Seed or Seed3, on 2x 1x20 sockets",Module:Electrosmith_Daisy_Seed
+1,U1,TL072,ST TL072CDT,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+1,U2,MCP6002,Microchip MCP6002T-I/SN,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+1,U3,H11L1S,Everlight H11L1S(TA),Package_DIP:SMDIP-6_W9.53mm
+1,U4,LM4040 10V,TI LM4040C10IDBZR,Package_TO_SOT_SMD:SOT-23
