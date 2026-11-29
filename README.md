@@ -27,3 +27,9 @@ The firmware uses Electrosmith's libDaisy (MIT licence) as a git submodule:
 ```bash
 git clone --recursive <this repository>
 ```
+
+## Licence
+
+MIT, for everything in this repository: the hardware design files, the firmware and the
+documents. See [LICENSE](LICENSE). libDaisy, linked as a submodule, is Electrosmith's and
+carries its own MIT licence.
